@@ -2,8 +2,8 @@
 
 Este repositorio centraliza la matriz de compatibilidad y descargas de **LuminaOpt** para **Fabric**, **NeoForge** y **Forge**, incluyendo soporte de **OpenGL + LuminaShader**, **200 Chunks LOD** y **Vulkan (VulkanMod)**.
 
-> **Instalador Universal (doble clic `.jar`):** [Descargar LuminaOpt v1.0.0](https://github.com/TRYN28/LuminaOpt/releases/download/v1.0.0/LuminaOpt-1.0.0-mc26.4.1-installer.jar)  
-> **Shaderpack Standalone (`LuminaShader.zip`):** [Descargar LuminaShader v1.0.0](https://github.com/TRYN28/LuminaOpt/releases/download/v1.0.0/LuminaShader-1.0.0.zip)  
+> **Instalador Universal Standalone (doble clic `.jar`):** [Descargar LuminaOpt v2.0.0](https://github.com/TRYN28/LuminaOpt/releases/download/v2.0.0/LuminaOpt-2.0.0-mc26.4.1-installer.jar)  
+> **Shaderpack Standalone (`LuminaShader.zip`):** [Descargar LuminaShader v2.0.0](https://github.com/TRYN28/LuminaOpt/releases/download/v2.0.0/LuminaShader-2.0.0.zip)  
 > **Código Fuente Principal:** [TRYN28/LuminaOpt](https://github.com/TRYN28/LuminaOpt)
 
 ---
