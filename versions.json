@@ -1,0 +1,80 @@
+{
+  "project": "LuminaOpt",
+  "latest_release": "1.0.0",
+  "installer_download": "https://github.com/TRYN28/LuminaOpt/releases/download/v1.0.0/LuminaOpt-1.0.0-mc26.4.1-installer.jar",
+  "shader_download": "https://github.com/TRYN28/LuminaOpt/releases/download/v1.0.0/LuminaShader-1.0.0.zip",
+  "versions": [
+    {
+      "minecraft": "26.4.1",
+      "status": "recommended",
+      "loaders": {
+        "fabric": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": false, "realms": true },
+        "neoforge": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": false, "realms": true },
+        "forge": { "supported": true, "opengl_shaders": false, "lod_200": false, "vulkan": false, "realms": true }
+      }
+    },
+    {
+      "minecraft": "26.4",
+      "status": "supported",
+      "loaders": {
+        "fabric": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": false, "realms": true },
+        "neoforge": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": false, "realms": true },
+        "forge": { "supported": true, "opengl_shaders": false, "lod_200": false, "vulkan": false, "realms": true }
+      }
+    },
+    {
+      "minecraft": "26.3",
+      "status": "supported",
+      "loaders": {
+        "fabric": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": false, "realms": true },
+        "neoforge": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": false, "realms": true },
+        "forge": { "supported": true, "opengl_shaders": false, "lod_200": false, "vulkan": false, "realms": true }
+      }
+    },
+    {
+      "minecraft": "26.2",
+      "status": "supported",
+      "loaders": {
+        "fabric": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": false, "realms": true },
+        "neoforge": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": false, "realms": true },
+        "forge": { "supported": true, "opengl_shaders": false, "lod_200": false, "vulkan": false, "realms": true }
+      }
+    },
+    {
+      "minecraft": "26.1.2",
+      "status": "supported",
+      "loaders": {
+        "fabric": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": true, "realms": true },
+        "neoforge": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": false, "realms": true },
+        "forge": { "supported": true, "opengl_shaders": false, "lod_200": false, "vulkan": false, "realms": true }
+      }
+    },
+    {
+      "minecraft": "1.21.4",
+      "status": "legacy-lts",
+      "loaders": {
+        "fabric": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": true, "realms": true },
+        "neoforge": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": false, "realms": true },
+        "forge": { "supported": true, "opengl_shaders": false, "lod_200": false, "vulkan": false, "realms": true }
+      }
+    },
+    {
+      "minecraft": "1.21.1",
+      "status": "legacy-lts",
+      "loaders": {
+        "fabric": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": true, "realms": true },
+        "neoforge": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": false, "realms": true },
+        "forge": { "supported": true, "opengl_shaders": false, "lod_200": false, "vulkan": false, "realms": true }
+      }
+    },
+    {
+      "minecraft": "1.20.1",
+      "status": "legacy-lts",
+      "loaders": {
+        "fabric": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": true, "realms": true },
+        "neoforge": { "supported": false, "opengl_shaders": false, "lod_200": false, "vulkan": false, "realms": false },
+        "forge": { "supported": true, "opengl_shaders": true, "lod_200": true, "vulkan": false, "realms": true }
+      }
+    }
+  ]
+}
